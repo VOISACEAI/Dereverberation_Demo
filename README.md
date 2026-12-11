@@ -1,5 +1,7 @@
 # Voisace Dereverberation Demo - Arabic Real-world Noise
 
+**Explore VOISACE:** [Try the free audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Request an engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme)
+
 
 <!-- VAMP_REPOSITORY_COVER_START -->
 <p align="center">
