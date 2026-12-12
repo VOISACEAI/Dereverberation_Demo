@@ -2,7 +2,7 @@
 
 Listen for the decay after each phrase and whether the next word starts clearly. Compare speech in wind and everyday background noise.
 
-**Explore VOISACE:** [Try the free audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Request an engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme)
+**Explore VOISACE:** [Try the free audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme) · [Request an engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme&requestType=audio-sample-processing&subject=Speech%20dereverberation%20evaluation#eval-form)
 
 <!-- VAMP_REPOSITORY_COVER_START -->
 <p align="center">
@@ -21,11 +21,18 @@ Listen for the decay after each phrase and whether the next word starts clearly.
 | [French Real-world Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-216DC05257-Voisace_Dereverberation_Demo_-_French_Real-world_Noise.md) | 2026-12-10 |
 | [Turkish Wind Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-DFFE3755BB-Voisace_Dereverberation_Demo_-_Turkish_Wind_Noise.md) | 2026-12-09 |
 
+## Listen for room reflections
+
+| Recording | What to compare at a fixed playback level |
+| --- | --- |
+| [Czech · wind](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-461C846C3D-Voisace_Dereverberation_Demo_-_Czech_Wind_Noise.md) | Replay a short pause after a vowel. Listen for a fading tail and distinguish it from the continuing wind. |
+| [Swedish · everyday noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-5FB986FD93-Voisace_Dereverberation_Demo_-_Swedish_Real-world_Noise.md) | Check whether the last syllable of one word masks the first consonant of the next. |
+
+Compare the original and processed segments within each recording. Different speakers and rooms make comparisons between clips unreliable. The videos do not establish a measured reverberation time.
+
 ## Evaluate on your device
 
-Keep playback volume fixed. Compare pauses, word endings and quieter syllables at different microphone distances.
-
-These examples are qualitative. For an engineering assessment, share your processor, microphone layout, sample rate, latency budget and deployment environment. Reference the sample date and ID from the archive.
+[Request a dereverberation evaluation](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=dereverberation_readme&requestType=audio-sample-processing&subject=Speech%20dereverberation%20evaluation#eval-form). Include a sample ID and timestamp, what you heard, and what you expected. For device integration, add the target processor, sample rate, microphone layout, speaker distance and room size, and latency budget. Share only recordings you have permission to use.
 
 ## VAMP Demo Archive
 
