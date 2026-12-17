@@ -36,6 +36,7 @@ Compare the original and processed segments within each recording. Different spe
 
 ## VAMP Demo Archive
 
+- 2026-12-17: [Voisace Dereverberation Demo - French Wind Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-6AC956AB9B-Voisace_Dereverberation_Demo_-_French_Wind_Noise.md) - `VIN-6AC956AB9B`
 - 2026-12-16: [Voisace Dereverberation Demo - Multilingual Real-world Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-191E38F1FE-Voisace_Dereverberation_Demo_-_Multilingual_Real-world_Noise.md) - `VIN-191E38F1FE`
 - 2026-12-14: [Voisace Dereverberation Demo - Arabic Real-world Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-F64422912C-Voisace_Dereverberation_Demo_-_Arabic_Real-world_Noise.md) - `VIN-F64422912C`
 - 2026-12-13: [Voisace Dereverberation Demo - Finnish Real-world Noise](https://github.com/VOISACEAI/Dereverberation_Demo/blob/main/demos/VIN-B116B90854-Voisace_Dereverberation_Demo_-_Finnish_Real-world_Noise.md) - `VIN-B116B90854`
